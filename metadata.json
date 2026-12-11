@@ -1,0 +1,11 @@
+{
+  "name": "Meter Pro Helpdesk integration",
+  "short_name": "MeterPro",
+  "description": "Professional Meter Reading \u0026 Consumer Management Utility",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
